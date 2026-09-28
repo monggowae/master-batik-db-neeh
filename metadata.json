@@ -1,0 +1,6 @@
+{
+  "name": "Grosir Batik Abdurrahman",
+  "description": "Sistem Internal Grosir Batik Abdurrahman: Dashboard & Report, Daftar Pembelian, Manajemen Produk & Kategori, Manajemen Customer, Pengiriman & Logistik, dan Pengaturan Sistem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
